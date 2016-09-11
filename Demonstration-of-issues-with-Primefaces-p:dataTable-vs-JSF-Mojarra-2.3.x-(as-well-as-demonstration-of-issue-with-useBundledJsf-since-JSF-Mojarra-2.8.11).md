@@ -18,6 +18,9 @@ The project also includes under ./lib for convenience these Mojarra versions: ja
 For example, the Issue#1 p:dataTable problem does not occur with any of the javax.faces-2.2.8-x.jar versions, so to show it is a problem with javax.faces-2.3.0-m06.jar, copy that jar over .../glassfish/modules/javax.faces.jar.
 
 
+***
+
+
 ### To demonstrate the Issue#1 row-editable p:dataTable problem with javax.faces-2.3.0-m06.jar
 
 - First use the javax.faces.jar provided with NetBeans8.1/Glassfish4.1.1 (or copy one of the javax.faces-2.2.8-x.jar versions provided over .../glassfish/modules/javax.faces.jar).
@@ -125,6 +128,8 @@ For example, the Issue#1 p:dataTable problem does not occur with any of the java
 	`at java.lang.Thread.run(Thread.java:745)`
 
 
+***
+
 ### To demonstrate the Issue#2 with useBundledJsf
 
 A full description is given [on stackoverflow](http://stackoverflow.com/questions/39426063/glassfish4-1-1-usebundledjsf-fails-partially-causes-target-unreachable-iden).
@@ -153,7 +158,7 @@ To demonstrate the problem:
 The viewBean does not resolve as a managed bean, giving the error reported above. 
 
 
-
+***
 
 
 

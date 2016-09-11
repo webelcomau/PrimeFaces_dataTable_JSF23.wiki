@@ -2,7 +2,7 @@ This mini test web app demonstrates:
 
 - Issue#1: An issue with a basic editable Primefaces p:dataTable vs JSF Mojarra 2.3.x 
 
-- Issue#2: An issue with useBundledJsf in glassfish-web.xml.
+- Issue#2: An issue with useBundledJsf in glassfish-web.xml. Reported as: [JAVASERVERFACES-4182 useBundledJsf does not work completely: causes Target Unreachable, identifier … resolved to null](https://java.net/jira/browse/JAVASERVERFACES-4182)
 
 Currently for:
 
@@ -137,6 +137,7 @@ A full description is given [on stackoverflow](http://stackoverflow.com/question
 One used to be able to easily use an application-specific JSF version by including this in glassfish-web.xml:
 
 `<property name="useBundledJsf" value="true" />`
+
 `<class-loader delegate="false" />`
 
 It now (apparently since Mojarra 2.2.8-11.jar) only works partially; JSF annotations are not caught, so managed beans are not identified, resulting in this error:

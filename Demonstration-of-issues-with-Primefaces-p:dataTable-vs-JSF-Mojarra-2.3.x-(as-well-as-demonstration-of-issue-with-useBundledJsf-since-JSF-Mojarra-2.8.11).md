@@ -13,7 +13,7 @@ Currently for:
 
 The project also includes under ./lib for convenience these Mojarra versions: javax.faces-2.2.8-12.jar, javax.faces-2.2.8-17.jar, javax.faces-2.2.8-18.jar
 
-**IMPORTANT: because of Issue#2 (the useBundledJsf problem) in order to investigate Issue#1 (the p:dataTable problem) completely, you can't simply switch between application-specific javax.faces.jar versions using the NetBeans library jar chooser in the project. TO COMPARE USING YOU MUST THEREFORE COPY the desired javax.faces.jar version over .../glassfish/modules/javax.faces.jar (with Glassfish stopped, and then clear the Glassfish caches before restarting each time).**
+**IMPORTANT: because of Issue#2 (the useBundledJsf problem) in order to investigate Issue#1 (the p:dataTable problem) completely, you can't simply switch between application-specific javax.faces.jar versions using the NetBeans library jar chooser in the project. TO COMPARE USING DIFFERENT JSF MOJARRA VERSIONS YOU MUST THEREFORE COPY THE DESIRED javax.faces.jar VERSION OVER .../glassfish/modules/javax.faces.jar (with Glassfish stopped, and then - to be sure - clear the Glassfish caches before restarting each time).**
 
 For example, the Issue#1 p:dataTable problem does not occur with any of the javax.faces-2.2.8-x.jar versions, so to show it is a problem with javax.faces-2.3.0-m06.jar, copy that jar over .../glassfish/modules/javax.faces.jar.
 

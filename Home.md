@@ -1,3 +1,5 @@
+# Demonstration of issues with Primefaces p:dataTable vs JSF Mojarra 2.3.x (and issue with useBundledJsf since JSF Mojarra 2.8.11)
+
 This mini test web app demonstrates:
 
 - Issue#1: An issue with a basic editable Primefaces p:dataTable vs JSF Mojarra 2.3.x 

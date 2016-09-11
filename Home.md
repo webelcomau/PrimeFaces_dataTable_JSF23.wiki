@@ -2,7 +2,8 @@
 
 This mini test web app demonstrates:
 
-- Issue#1: An issue with a basic editable Primefaces p:dataTable vs JSF Mojarra 2.3.x 
+- Issue#1: An issue with a basic editable Primefaces p:dataTable vs JSF Mojarra 2.3.x reported as [JAVASERVERFACES-4183
+Mojarra 2.3.0-m06: Glassfish4.1.1: Primefaces 6.0: basic p:dataTable with rowEdit fails](https://java.net/jira/browse/JAVASERVERFACES-4183)
 
 - Issue#2: An issue with useBundledJsf in glassfish-web.xml. Reported as: [JAVASERVERFACES-4182 useBundledJsf does not work completely: causes Target Unreachable, identifier … resolved to null](https://java.net/jira/browse/JAVASERVERFACES-4182)
 

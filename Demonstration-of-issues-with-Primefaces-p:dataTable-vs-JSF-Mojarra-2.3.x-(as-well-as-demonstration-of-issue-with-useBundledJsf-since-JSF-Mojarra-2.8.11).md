@@ -131,18 +131,18 @@ A full description is given [on stackoverflow](http://stackoverflow.com/question
 
 One used to be able to easily use an application-specific JSF version by including this in glassfish-web.xml:
 
-  `<property name="useBundledJsf" value="true" />`
-  `<class-loader delegate="false" />`
+`<property name="useBundledJsf" value="true" />`
+`<class-loader delegate="false" />`
 
 It now (apparently since Mojarra 2.2.8-11.jar) only works partially; JSF annotations are not caught, so managed beans are not identified, resulting in this error:
 
-    `Target Unreachable, identifier 'viewBean' resolved to null`
+`Target Unreachable, identifier 'viewBean' resolved to null`
 
 To demonstrate the problem:
 
-- uncomment the 2 lines given above in glassfish-web.xml to ensure it will use an app-specific JSF.
+- Uncomment the 2 lines given above in glassfish-web.xml to ensure it will use an app-specific JSF.
 
-- In NetBeans, use the Library feature to add this jar to the project: ./lib/javax.faces-2.2.8-18.jar (which is known to run the project fine when otherwise used via .../glassfish/modules/javax.faces.jar
+- In NetBeans, use the Library feature to add this jar to the project: ./lib/javax.faces-2.2.8-18.jar (which is known to run the project fine when otherwise used via .../glassfish/modules/javax.faces.jar).
 
 - Clean and build the project, then run the web app.
 
